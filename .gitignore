@@ -1,0 +1,4 @@
+leapGestRecog/
+__pycache__/
+*.pyc
+hand_gesture_cnn.keras
